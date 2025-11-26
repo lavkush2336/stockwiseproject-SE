@@ -1,7 +1,7 @@
 <?PHP
     $server='localhost';
-	$user='StockWise';
-	$pw='DBMS';
+	$user='Root';
+	$pw=' ';
 	$db='StockWise';
 	$con=mysqli_connect($server,$user,$pw,$db);
 ?>
